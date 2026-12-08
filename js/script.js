@@ -68,4 +68,7 @@ function cycleTheme() {
 	applyTheme(currentTheme);
 }
 
-document.getElementById('clickme').addEventListener('click', cycleTheme);
+document.getElementById('clickme').addEventListener('click', (e) => {
+	e.preventDefault();
+	cycleTheme();
+});

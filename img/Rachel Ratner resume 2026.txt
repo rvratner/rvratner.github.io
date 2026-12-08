@@ -4,17 +4,19 @@ rachelratner@gmail.com
 
 PROFILE
 
-Senior Full Stack Software Engineer with 12+ years of experience building tools for scientific research and data-intensive applications. Skilled across the full stack: TypeScript/React front ends, Flask/Python APIs, database design, and infrastructure. Experienced training and fine-tuning ML models and building tools that enable researchers to label data, visualize results, and scale scientific workflows.
+Senior Full Stack Software Engineer with 16+ years of experience building tools for scientific research and data-intensive applications. Skilled across the full stack: TypeScript/React front ends, Flask/Python APIs, database design, and infrastructure, plus mobile development in Kotlin, Swift, and React Native. Experienced training and fine-tuning ML models and building tools that enable researchers to label data, visualize results, and scale scientific workflows.
 
 EXPERIENCE
 
 Senior Software Engineer, Allen Institute for AI (AI2); Seattle, WA -- 2021-Present
 
-OlmoEarth: Built a full-stack application enabling researchers to label geospatial data and train machine learning models. Developed the TypeScript/React front end, Flask/Python REST APIs, and database schemas. Trained and fine-tuned ML models and evaluated results. Collected requirements from scientists and identified opportunities for new tooling to simplify and scale their workflows.
+OlmoEarth: Built a full-stack application enabling researchers to label geospatial data and train machine learning models. Developed the TypeScript/React front end, Flask/Python REST APIs, and database schemas. Trained and fine-tuned ML models and evaluated results. Collected requirements from ML researchers and identified opportunities for new tooling to simplify and scale their workflows.
+
+Wildlands: Built a native Android app in Kotlin for tracking forest fuels.
 
 MolmoSpaces: Built the demo website for MolmoSpaces, which renders MuJoCo physics simulations in the browser. Integrated MuJoCo with Three.js to create navigable 3D environments for virtual robots.
 
-Skylight: Led the Skylight project following its transition from Vulcan to AI2. Built UI tools for annotating and visualizing ML training data.
+Skylight: Was the primary UI developer on the Skylight project following its transition from Vulcan to AI2. Built UI tools for annotating and visualizing ML training data.
 
 Senior Software Engineer, Vulcan; Seattle, WA -- 2017-2021
 
@@ -22,7 +24,7 @@ Architected and developed end-to-end applications for the Skylight team, a platf
 
 Design Technologist / Web Development Engineer II, Amazon; Seattle, WA -- 2013-2017
 
-Developed custom landing pages for Fortune 500 companies, and built a reusable "Landing Page Builder" in React that streamlined the creation and scalability of these pages. Collaborated extensively with QA and designers within the Amazon Marketing Group.
+Developed custom landing pages for Fortune 500 companies, and built a reusable "Landing Page Builder" in React that streamlined the creation and scalability of these pages. Built ads for Amazon's mobile app. Collaborated extensively with QA and designers within the Amazon Marketing Group.
 
 Junior Front End Web Developer, BKWLD; Seattle, WA -- 2012-2013
 
@@ -44,7 +46,11 @@ University of Puget Sound -- B.A. in Creative Writing, 2001
 
 SKILLS
 
-TypeScript, JavaScript, Python, React, Flask, Three.js, GraphQL, SQL, MongoDB, Docker, Kubernetes, GitHub Actions, CSS, SASS, Webpack, ElasticSearch, Mapbox, Prometheus, Redis, Node.js, Google Cloud Platform, AWS.
+TypeScript, JavaScript, Python, Kotlin, Swift, React Native, Android, iOS, React, Flask, NumPy, Pandas, Three.js, GraphQL, SQL, MongoDB, Docker, Kubernetes, GitHub Actions, CSS, SASS, Webpack, ElasticSearch, Mapbox, Prometheus, Redis, Node.js, Google Cloud Platform, AWS.
+
+PROJECTS
+
+Satellite Image Explorer (github.com/rvratner/satellite-image-explorer): A Python pipeline for processing and visualizing Sentinel-2 satellite imagery using numpy, pandas, scipy, xarray, and dask, with a React/TypeScript frontend and Flask API.
 
 HOBBIES
 
